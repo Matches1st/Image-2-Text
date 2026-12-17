@@ -1,0 +1,6 @@
+{
+  "name": "Novel Cipher Vault",
+  "description": "Upload images or PDFs to generate a custom encrypted character string using a novel cryptographic algorithm, and decrypt it anytime to restore the original file with full preview, copy, and download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
